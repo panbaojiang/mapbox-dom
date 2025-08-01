@@ -1,0 +1,50 @@
+{
+    "nameDefault": "YZT1694159107667",
+    "baseDefault": "YZT1642773759989",
+    "names": [
+        {
+            "title": "无",
+            "img": "",
+            "id": "none"
+        },
+        {
+            "title": "广东2022年注记",
+            "img": "YZT1642773520596",
+            "id": "YZT1694159107667@1VlOfRHby7YiWBjdp41JtZCg6XFXyzo6"
+        }],
+    "bases": [
+        {
+            "title": "无",
+            "img": "",
+            "id": "none"
+        },
+        {
+            "title": "广东2022年2米影像图",
+            "img": "YZT1652875215960",
+            "id": "YZT1652875215960"
+        },
+        {
+            "title": "广东2022年地图（通用版）",
+            "img": "YZT1642773564339",
+            "id": "YZT1694159105477@oeBftz1QdHJ3kauQSAhaF9SVw0FQK0Wf",
+            "token":"oeBftz1QdHJ3kauQSAhaF9SVw0FQK0Wf"
+        },
+
+        {
+            "title": "广东工作界线图",
+            "img": "YZT1597746952973",
+            "id": "YZT1597746952973"
+        },
+
+        {
+            "title": "广东2020年下半年2米影像图",
+            "img": "YZT1611655674886",
+            "id": "YZT1611655674886"
+        },
+        {
+            "title": "广东2020年地图",
+            "img": "YZT1610609202768",
+            "id": "YZT1610609202768"
+        }
+    ]
+}
